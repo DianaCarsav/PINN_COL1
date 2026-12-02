@@ -1,0 +1,29 @@
+Software                                           	2.1.4 (GUI used)
+Computer name                                      	3120-210076
+Generating date                                    	18-Sep-2026
+Generating time                                  	15:16:41
+MATLAB version                                   	25.2.0.3360999 (R2025b) Update 7
+Computed                                         	Functionals of the geopotential
+Geopotential model file                          	C:\Users\diana.salazar\Downloads\EIGEN-6C4.gfc
+Digital terrain model file                         	D:\QgeoidBOGA2026\dependencies\Graflab\Earth2014_SUR2014_10800.mat
+Newtonian gravitational constant (m^3*kg^-1*s^-2)  	6.67259000000000e-11
+Density of the crust (kg*m^-3)                     	2.67000000000000e+03
+GM of the geopotential model (m^3*s^-2)          	3.98600441500000e+14
+R of the geopotential model (m)                  	6.37813646000000e+06
+Minimum used degree                              	0
+Maximum used degree                              	719
+Reference ellipsoid                              	GRS80
+Type of the input coordinates                    	Ellipsoidal
+Latitude limit North (deg)                       	1.29992800000000e+01
+Latitude limit South (deg)                       	-5.00000000000000e+00
+Longitude limit West (deg)                       	-7.90000000000000e+01
+Longitude limit East (deg)                       	-6.60005200000000e+01
+Latitude parallels                               	217
+Longitude parallels                              	157
+Number of grid points                            	34069
+Grid height above the reference surface (m)      	0.00000000000000e+00
+Computation time (dd:hh:mm:ss)                     	00:00:00:30
+Computation of fully normalized ALFs             	Standard forward column method
+
+Exported data file contains the following columns:
+Ellipsoidal Latitude (deg)   Longitude (deg)   Height_anomaly (m)   
